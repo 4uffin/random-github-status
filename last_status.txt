@@ -1,1 +1,1 @@
-Dependency injection for loose coupling.
+I ground up some aspirin and put it in his food.
