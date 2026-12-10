@@ -1,1 +1,1 @@
-Dark mode is the only mode
+X11 is the past, Wayland is the future (eventually).
