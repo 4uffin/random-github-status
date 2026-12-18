@@ -1,1 +1,1 @@
-Debugging is like being the detective in a movie where you are also the murderer.
+If it isn't broken, you haven't added enough features yet.
