@@ -1,1 +1,1 @@
-42: The answer to everything
+Big O: O(1) is the dream
