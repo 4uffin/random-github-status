@@ -1,1 +1,1 @@
-This is the way
+42: The answer to everything
